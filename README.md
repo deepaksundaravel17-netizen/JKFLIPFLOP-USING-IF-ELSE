@@ -1,7 +1,7 @@
 # JKFLIPFLOP-USING-IF-ELSE
 
 **AIM:** 
-
+ 
 To implement  JK flipflop using verilog and validating their functionality using their functional tables
 
 **SOFTWARE REQUIRED:**
@@ -38,11 +38,32 @@ The maximum possible groupings of adjacent ones are already shown in the figure.
 
 **PROGRAM**
 
-/* Program for flipflops and verify its truth table in quartus using Verilog programming. Developed by: RegisterNumber:
-*/
+module exp6(j,k,clk,q,qbar); input j,k,clk; output reg q,qbar; initial begin q=1'b0; q=1'b1; end
+
+always @(posedge clk) begin q<=(j&~q)|(~k&q); qbar<=~q; end endmodule/* Program for flipflops and verify its truth table in quartus using Verilog programming.
+
+begin 
+    if (!reset)
+        begin
+           q <= q;
+           qb <=qb;
+        end   
+
+Developed by:DEEPAK S
+
+RegisterNumber:26019088
+
 
 **RTL LOGIC FOR FLIPFLOPS**
 
+<img width="836" height="434" alt="image" src="https://github.com/user-attachments/assets/7755e400-aac6-44c8-9921-167d242280ff" />
+
+
+
 **TIMING DIGRAMS FOR FLIP FLOPS**
 
+<img width="834" height="396" alt="image" src="https://github.com/user-attachments/assets/2deb70a9-2615-4f95-94ac-5dc327a57aa5" />
+
+
 **RESULTS**
+THUS the jk flipflpo is implement and verified
